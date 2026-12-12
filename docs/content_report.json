@@ -1,0 +1,843 @@
+{
+ "total": 1221,
+ "failures": [],
+ "duplicates": [],
+ "near": [
+  [
+   "css",
+   0.89,
+   "Which symbol starts a class selector?",
+   "Which symbol starts an id selector?"
+  ],
+  [
+   "javascript",
+   0.88,
+   "Which keyword declares a block-scoped variable that can be r",
+   "Which keyword declares a variable that cannot be reassigned?"
+  ],
+  [
+   "nodejs",
+   0.89,
+   "How do you import a module in CommonJS?",
+   "How do you load a module in CommonJS?"
+  ],
+  [
+   "c",
+   0.92,
+   "Which header declares printf?",
+   "Which header file declares printf?"
+  ],
+  [
+   "c",
+   0.9,
+   "What is wrong with this code?\nchar *s = \"hi\"; s[0] = 'H';",
+   "What is wrong with this: char *s = \"hello\"; s[0] = 'H';"
+  ],
+  [
+   "c",
+   1.0,
+   "What does this program print?\n\n#include <stdio.h>\nint main(v",
+   "What does this program print?\n\n#include <stdio.h>\nint main(v"
+  ],
+  [
+   "mongodb",
+   0.88,
+   "Which method updates the first document that matches a filte",
+   "Which method returns only the first document that matches a "
+  ],
+  [
+   "ce-reasoning",
+   0.88,
+   "A cube painted red on all faces is cut into 27 equal small c",
+   "A cube painted on all faces is cut into 27 equal small cubes"
+  ],
+  [
+   "ce-verbal",
+   0.94,
+   "Choose the word closest in meaning to 'rapid'.",
+   "Choose the word closest in meaning to 'candid'."
+  ],
+  [
+   "ce-verbal",
+   0.88,
+   "Choose the word opposite in meaning to 'ancient'.",
+   "Choose the word opposite in meaning to 'generous'."
+  ],
+  [
+   "ce-verbal",
+   0.92,
+   "Choose the word opposite in meaning to 'ancient'.",
+   "Choose the word opposite in meaning to 'scarce'."
+  ],
+  [
+   "ce-verbal",
+   0.91,
+   "Choose the word opposite in meaning to 'ancient'.",
+   "Choose the word opposite in meaning to 'benevolent'."
+  ],
+  [
+   "ce-verbal",
+   0.92,
+   "Choose the word opposite in meaning to 'ancient'.",
+   "Choose the word opposite in meaning to 'taciturn'."
+  ],
+  [
+   "ce-verbal",
+   0.9,
+   "Choose the word opposite in meaning to 'generous'.",
+   "Choose the word opposite in meaning to 'benevolent'."
+  ],
+  [
+   "ce-verbal",
+   0.89,
+   "Choose the word closest in meaning to 'enormous'.",
+   "Choose the word closest in meaning to 'obsequious'."
+  ],
+  [
+   "ce-verbal",
+   0.89,
+   "Choose the word opposite in meaning to 'scarce'.",
+   "Choose the word opposite in meaning to 'taciturn'."
+  ]
+ ],
+ "verdicts": [
+  {
+   "slug": "html-beginner",
+   "title": "HTML Beginner",
+   "category": "web",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 21,
+   "pool": 30,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "html-intermediate",
+   "title": "HTML Intermediate",
+   "category": "web",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 38,
+   "pool": 30,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "html-advanced",
+   "title": "HTML Advanced",
+   "category": "web",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 61,
+   "pool": 33,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "css-beginner",
+   "title": "CSS Beginner",
+   "category": "web",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 20,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "css-intermediate",
+   "title": "CSS Intermediate",
+   "category": "web",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 40,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "css-advanced",
+   "title": "CSS Advanced",
+   "category": "web",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 60,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "javascript-beginner",
+   "title": "JavaScript Beginner",
+   "category": "web",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "javascript-intermediate",
+   "title": "JavaScript Intermediate",
+   "category": "web",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 44,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "javascript-advanced",
+   "title": "JavaScript Advanced",
+   "category": "web",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 58,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "react-beginner",
+   "title": "React Beginner",
+   "category": "web",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 20,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "react-intermediate",
+   "title": "React Intermediate",
+   "category": "web",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 40,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "react-advanced",
+   "title": "React Advanced",
+   "category": "web",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 60,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "nodejs-beginner",
+   "title": "Node.js Beginner",
+   "category": "web",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "nodejs-intermediate",
+   "title": "Node.js Intermediate",
+   "category": "web",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 43,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "nodejs-advanced",
+   "title": "Node.js Advanced",
+   "category": "web",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "expressjs-beginner",
+   "title": "Express.js Beginner",
+   "category": "web",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 20,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "expressjs-intermediate",
+   "title": "Express.js Intermediate",
+   "category": "web",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 40,
+   "pool": 23,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "expressjs-advanced",
+   "title": "Express.js Advanced",
+   "category": "web",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "angular-beginner",
+   "title": "Angular Beginner",
+   "category": "web",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 20,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "angular-intermediate",
+   "title": "Angular Intermediate",
+   "category": "web",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 40,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "angular-advanced",
+   "title": "Angular Advanced",
+   "category": "web",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "c-beginner",
+   "title": "C Beginner",
+   "category": "language",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "c-intermediate",
+   "title": "C Intermediate",
+   "category": "language",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 43,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "c-advanced",
+   "title": "C Advanced",
+   "category": "language",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 22,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "cpp-beginner",
+   "title": "C++ Beginner",
+   "category": "language",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "cpp-intermediate",
+   "title": "C++ Intermediate",
+   "category": "language",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 43,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "cpp-advanced",
+   "title": "C++ Advanced",
+   "category": "language",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "java-beginner",
+   "title": "Java Beginner",
+   "category": "language",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "java-intermediate",
+   "title": "Java Intermediate",
+   "category": "language",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 43,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "java-advanced",
+   "title": "Java Advanced",
+   "category": "language",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "python-beginner",
+   "title": "Python Beginner",
+   "category": "language",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "python-intermediate",
+   "title": "Python Intermediate",
+   "category": "language",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 43,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "python-advanced",
+   "title": "Python Advanced",
+   "category": "language",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "csharp-beginner",
+   "title": "C# Beginner",
+   "category": "language",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "csharp-intermediate",
+   "title": "C# Intermediate",
+   "category": "language",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 43,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "csharp-advanced",
+   "title": "C# Advanced",
+   "category": "language",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "mongodb-beginner",
+   "title": "MongoDB Beginner",
+   "category": "database",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 20,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "mongodb-intermediate",
+   "title": "MongoDB Intermediate",
+   "category": "database",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 40,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "mongodb-advanced",
+   "title": "MongoDB Advanced",
+   "category": "database",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "sql-beginner",
+   "title": "SQL & Databases Beginner",
+   "category": "database",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 20,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "sql-intermediate",
+   "title": "SQL & Databases Intermediate",
+   "category": "database",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 40,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "sql-advanced",
+   "title": "SQL & Databases Advanced",
+   "category": "database",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 60,
+   "pool": 23,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "dotnet-beginner",
+   "title": ".NET Beginner",
+   "category": "database",
+   "difficulty": "beginner",
+   "questions": 20,
+   "target": 20,
+   "marks": 22,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "dotnet-intermediate",
+   "title": ".NET Intermediate",
+   "category": "database",
+   "difficulty": "intermediate",
+   "questions": 20,
+   "target": 20,
+   "marks": 40,
+   "pool": 21,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "dotnet-advanced",
+   "title": ".NET Advanced",
+   "category": "database",
+   "difficulty": "advanced",
+   "questions": 20,
+   "target": 20,
+   "marks": 59,
+   "pool": 20,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "common-entrance-standard",
+   "title": "Common Entrance Examination \u2013 Standard",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 50,
+   "target": 50,
+   "marks": 50,
+   "pool": null,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "common-entrance-foundation",
+   "title": "Common Entrance Examination \u2013 Foundation",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 50,
+   "target": 50,
+   "marks": 50,
+   "pool": null,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "common-entrance-challenge",
+   "title": "Common Entrance Examination \u2013 Challenge",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 50,
+   "target": 50,
+   "marks": 50,
+   "pool": null,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "ce-quant-practice",
+   "title": "Common Entrance \u2013 Quantitative Aptitude Section Test",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 25,
+   "target": 25,
+   "marks": 25,
+   "pool": 70,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "ce-reasoning-practice",
+   "title": "Common Entrance \u2013 Logical Reasoning Section Test",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 25,
+   "target": 25,
+   "marks": 25,
+   "pool": 57,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "ce-verbal-practice",
+   "title": "Common Entrance \u2013 Verbal Ability Section Test",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 25,
+   "target": 25,
+   "marks": 25,
+   "pool": 64,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "ce-analytical-practice",
+   "title": "Common Entrance \u2013 Analytical Thinking Section Test",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 25,
+   "target": 25,
+   "marks": 25,
+   "pool": 61,
+   "status": "READY",
+   "issues": []
+  },
+  {
+   "slug": "aptitude-coding-60",
+   "title": "Aptitude & Coding Assessment (60 Questions)",
+   "category": "entrance",
+   "difficulty": "mixed",
+   "questions": 60,
+   "target": 60,
+   "marks": 100,
+   "pool": null,
+   "status": "READY",
+   "issues": []
+  }
+ ],
+ "coverage": {
+  "html": {
+   "beginner": 30,
+   "intermediate": 30,
+   "advanced": 33
+  },
+  "css": {
+   "beginner": 21,
+   "intermediate": 20,
+   "advanced": 21
+  },
+  "javascript": {
+   "beginner": 21,
+   "intermediate": 20,
+   "advanced": 21
+  },
+  "react": {
+   "beginner": 20,
+   "intermediate": 20,
+   "advanced": 20
+  },
+  "nodejs": {
+   "beginner": 21,
+   "intermediate": 20,
+   "advanced": 20
+  },
+  "expressjs": {
+   "beginner": 21,
+   "intermediate": 23,
+   "advanced": 20
+  },
+  "angular": {
+   "beginner": 21,
+   "intermediate": 21,
+   "advanced": 21
+  },
+  "c": {
+   "beginner": 21,
+   "intermediate": 20,
+   "advanced": 22
+  },
+  "cpp": {
+   "beginner": 20,
+   "intermediate": 20,
+   "advanced": 20
+  },
+  "java": {
+   "beginner": 21,
+   "intermediate": 20,
+   "advanced": 21
+  },
+  "python": {
+   "beginner": 21,
+   "intermediate": 20,
+   "advanced": 20
+  },
+  "csharp": {
+   "beginner": 20,
+   "intermediate": 20,
+   "advanced": 21
+  },
+  "mongodb": {
+   "beginner": 21,
+   "intermediate": 21,
+   "advanced": 21
+  },
+  "sql": {
+   "beginner": 20,
+   "intermediate": 20,
+   "advanced": 23
+  },
+  "dotnet": {
+   "beginner": 20,
+   "intermediate": 21,
+   "advanced": 20
+  },
+  "ce-quant": {
+   "beginner": 22,
+   "intermediate": 28,
+   "advanced": 20
+  },
+  "ce-reasoning": {
+   "beginner": 18,
+   "intermediate": 27,
+   "advanced": 12
+  },
+  "ce-verbal": {
+   "beginner": 20,
+   "intermediate": 29,
+   "advanced": 15
+  },
+  "ce-analytical": {
+   "beginner": 12,
+   "intermediate": 25,
+   "advanced": 24
+  },
+  "coding": {
+   "beginner": 4,
+   "intermediate": 4,
+   "advanced": 2
+  }
+ }
+}
